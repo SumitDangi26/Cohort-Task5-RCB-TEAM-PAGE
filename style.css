@@ -1,0 +1,79 @@
+@font-face {
+    font-family: hel;
+    src: url(/HelveticaNowDisplay-Regular.woff2);
+}
+@font-face {
+    font-family: cro;
+    src: url(/Alpino-Black.ttf);
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: hel;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+#main{
+  height: 100%;
+  width: 100%;
+  padding-left:75px;
+  display : flex;
+  gap : 30px;
+  flex-wrap: wrap;
+}
+#heading{
+    width: 100%;
+    height: 20px;
+    text-align: center;
+    color: rgb(239, 12, 12);
+    padding-top: 5px;
+    font-size: x-large;
+}
+h1{
+     font-family: cro;
+}
+.card{
+  height: 300px;
+  width: 250px;
+  background-color: rgb(214, 191, 184);
+  border-radius: 10px;
+  box-shadow: 5px 10px 25px rgba(0, 0, 0, 0.22);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: column;
+}
+.card img{
+  height: 100px;
+  width: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.card h2{
+  font-weight: 500;
+  font-size: 26px;
+  text-align: center;
+}
+.card p{
+  font-size: 14px;
+  font-weight: 600;
+  color: #111111;
+  text-align: center;
+}
+.card button{
+  border-radius: 50px;
+  padding: 10px 30px;
+  background-color: crimson;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border: 2px solid rgb(212, 93, 93);
+}
+.card button:hover{
+  background-color:transparent;
+  color: rgb(14, 14, 14);
+}
